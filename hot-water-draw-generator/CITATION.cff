@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Hot water draw generator: event-based, volume-stratified stochastic profiles for 12 household archetypes"
+version: 1.0.0
+date-released: 2026-12-05
+license: MIT
+authors:
+  - family-names: Shrestha
+    given-names: Alien
+    affiliation: "Department of Mathematics and Statistics, University of North Carolina at Charlotte"
+  - family-names: Khan
+    given-names: Taufiquar
+    affiliation: "Department of Mathematics and Statistics, University of North Carolina at Charlotte"
+keywords:
+  - domestic hot water
+  - stochastic load profiles
+  - water heaters
+  - demand response
+references:
+  - type: article
+    title: "Representative hot water draw profiles at high temporal resolution for simulating the performance of solar thermal systems"
+    authors:
+      - family-names: Edwards
+        given-names: Skai
+      - family-names: Beausoleil-Morrison
+        given-names: Ian
+      - family-names: "Laperrière"
+        given-names: "André"
+    journal: "Solar Energy"
+    volume: 111
+    start: 43
+    end: 52
+    year: 2015
+    doi: 10.1016/j.solener.2014.10.026
